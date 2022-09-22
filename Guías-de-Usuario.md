@@ -1,5 +1,3 @@
-# Guías de Usuario
-
 En esta sección de la Wiki puede encontrar varios recursos informativos que pueden ser útiles para aprender a realizar acciones específicas con la app, conocer sus capacidades, limitaciones y resolver posibles problemas o dudas. 
 
 ## Contenido
